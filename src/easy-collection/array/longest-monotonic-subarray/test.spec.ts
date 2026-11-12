@@ -1,6 +1,6 @@
 import { longestMonotonicSubarray } from "./solution";
 
-describe("Longest Strictly Increasing or Strictly Decreasing Subarray", () => {
+describe("3105. Longest Strictly Increasing or Strictly Decreasing Subarray:", () => {
   it("longestMonotonicSubarray should return 2 for nums = [1,4,3,3,2]", () => {
     const nums = [1, 4, 3, 3, 2];
     const result = longestMonotonicSubarray(nums);

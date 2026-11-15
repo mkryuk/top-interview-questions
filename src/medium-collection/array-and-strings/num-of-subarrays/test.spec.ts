@@ -1,6 +1,6 @@
 import { numOfSubarrays } from "./solution";
 
-describe("Number of Sub-arrays With Odd Sum", () => {
+describe("1524. Number of Sub-arrays With Odd Sum:", () => {
   it("numOfSubarrays should return 4 for arr = [1,3,5]", () => {
     const arr = [1, 3, 5];
     const result = numOfSubarrays(arr);

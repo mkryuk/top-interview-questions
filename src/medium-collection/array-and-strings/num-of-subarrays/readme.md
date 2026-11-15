@@ -1,4 +1,4 @@
-# Number of Sub-arrays With Odd Sum
+# 1524. Number of Sub-arrays With Odd Sum
 
 Given an array of integers arr, return the number of subarrays with an odd sum.
 

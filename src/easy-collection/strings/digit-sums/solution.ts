@@ -1,3 +1,14 @@
 export function digitSum(s: string, k: number): string {
-  return "";
+  while (s.length > k) {
+    let next = "";
+    for (let i = 0; i < s.length; i += k) {
+      let sum = 0;
+      for (let j = i; j < Math.min(i + k, s.length); j++) {
+        sum += Number(s[j]);
+      }
+      next += sum.toString();
+    }
+    s = next;
+  }
+  return s;
 }

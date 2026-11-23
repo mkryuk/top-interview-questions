@@ -1,6 +1,6 @@
 import { ProductOfNumbers } from "./solution";
 
-describe("Product of the Last K Numbers", () => {
+describe("1352. Product of the Last K Numbers", () => {
   it("ProductOfNumbers should pass test 1", () => {
     var productOfNumbers = new ProductOfNumbers();
     productOfNumbers.add(3); // [3]

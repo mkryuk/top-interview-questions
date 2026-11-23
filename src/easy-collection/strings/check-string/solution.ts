@@ -1,3 +1,3 @@
 export function checkString(s: string): boolean {
-  return false;
+  return !s.includes("ba");
 }

@@ -1,3 +1,11 @@
 export function firstMatchingIndex(s: string): number {
-  return 0;
+  const n = s.length;
+
+  for (let i = 0; i < Math.ceil(n / 2); i++) {
+    if (s[i] === s[n - i - 1]) {
+      return i;
+    }
+  }
+
+  return -1;
 }

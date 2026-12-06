@@ -1,6 +1,6 @@
 import { validArrangement } from "./solution";
 
-describe("Valid Arrangement of Pairs", () => {
+describe("2097. Valid Arrangement of Pairs", () => {
   it("validArrangement should return [[11,9],[9,4],[4,5],[5,1]] for pairs = [[5,1],[4,5],[11,9],[9,4]]", () => {
     const pairs = [
       [5, 1],

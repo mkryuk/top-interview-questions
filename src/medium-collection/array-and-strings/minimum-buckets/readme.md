@@ -1,4 +1,4 @@
-# Minimum Number of Food Buckets to Feed the Hamsters
+# 2086. Minimum Number of Food Buckets to Feed the Hamsters
 
 You are given a 0-indexed string hamsters where hamsters[i] is either:
 

@@ -1,6 +1,6 @@
 import { minimumBuckets } from "./solution";
 
-describe("Minimum Number of Food Buckets to Feed the Hamsters", () => {
+describe("2086. Minimum Number of Food Buckets to Feed the Hamsters:", () => {
   it('minimumBuckets should return 2 for hamsters = "H..H"', () => {
     const hamsters = "H..H";
     const result = minimumBuckets(hamsters);

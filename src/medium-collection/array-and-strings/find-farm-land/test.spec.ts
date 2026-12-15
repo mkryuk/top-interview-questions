@@ -1,6 +1,6 @@
 import { findFarmland } from "./solution";
 
-describe("Find All Groups of Farmland", () => {
+describe("1992. Find All Groups of Farmland:", () => {
   it("findFarmland should return [[0,0,0,0],[1,1,2,2]] for land = [[1,0,0],[0,1,1],[0,1,1]]", () => {
     const land = [
       [1, 0, 0],
